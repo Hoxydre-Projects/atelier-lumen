@@ -10,7 +10,7 @@
     .formules { display: grid; gap: 3.5rem; margin-top: 1.5rem; }
     .formule { display: flex; flex-direction: column; gap: 1rem; border-top: 2px solid var(--accent); padding-top: 1rem; }
     .formule .vue { margin: 0; }
-    .illustration { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+    .illustration { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
     .corps { display: flex; flex-direction: column; flex: 1; }
     .corps dt { font-weight: 700; margin-top: 0.75rem; }
     .corps dd { margin: 0; }
@@ -21,8 +21,8 @@
     .prix { font-family: var(--titre); font-size: 3.5rem; line-height: 1.1; color: #D9A441; background: #161514; }
     @media (min-width: 56rem) {
       .formules { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-      .illustration { aspect-ratio: 4 / 3; }
       .formule h2 { font-size: 2rem; }
+      .formule figcaption { min-height: 3.5em; }
     }
   </style>
 </head>
@@ -46,10 +46,10 @@
       <div class="formules">
         <article class="formule">
           <figure class="vue">
-            <svg class="illustration" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin d'un visage de trois quarts tourné vers une fenêtre à croisillons"><rect width="400" height="300" fill="#161514"/><path d="M180 45 L390 150 L390 300 L180 255 Z" fill="#6B5A39" opacity="0.35"/><rect x="30" y="45" width="150" height="210" fill="#D9A441"/><path d="M105 45V255M30 115H180M30 185H180" stroke="#161514" stroke-width="7"/><rect x="30" y="45" width="150" height="210" fill="none" stroke="#F2EEE6" stroke-width="6"/><path d="M200 300C205 240 232 212 262 208H305C345 215 370 250 376 300Z" fill="#D9A441"/><path d="M275 75C248 75 232 95 232 118V130L218 151L232 155L230 163L237 167L233 174C234 188 245 195 262 193V218H305V180C325 160 330 130 322 108C314 86 298 75 275 75Z" fill="#F2EEE6"/><path d="M232 110C232 80 253 62 282 64C318 66 338 94 334 136C332 168 324 190 340 218H296C304 196 296 180 297 162C285 160 282 142 291 132C272 122 263 108 262 95C255 104 244 110 232 110Z" fill="#6B5A39"/><path d="M237 127q8-5 16 0M265 127q8-5 17 0M240 135q5 4 10 0M268 135q5 4 10 0M236 168q9 4 17-1" fill="none" stroke="#161514" stroke-width="3" stroke-linecap="round"/></svg>
-            <figcaption>Illustration : visage de trois quarts près d'une fenêtre.</figcaption>
+            <div class="bloc vue-fenetre illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : visage de trois quarts, lumière de fenêtre"></div>
+            <figcaption>Visage de trois quarts, lumière de fenêtre.</figcaption>
           </figure>
-          <div>
+          <div class="corps">
             <h2>Portrait</h2>
             <p class="prix">67 €</p>
             <div class="accroche"><p>Je vous guide pour trouver des poses qui vous ressemblent.</p></div>
@@ -63,10 +63,10 @@
         </article>
         <article class="formule">
           <figure class="vue">
-            <svg class="illustration" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin de deux mariés sous un porche, entourés de confettis"><rect width="400" height="300" fill="#161514"/><path d="M85 260V140C85 75 135 42 200 42S315 75 315 140V260" fill="none" stroke="#6B5A39" stroke-width="26"/><path d="M55 262H345" stroke="#F2EEE6" stroke-width="6"/><circle cx="170" cy="119" r="19" fill="#F2EEE6"/><path d="M143 259L148 160Q151 141 170 141T194 162L197 259H176L170 205L164 259Z" fill="#6B5A39"/><path d="M160 142L170 162L180 142Z" fill="#F2EEE6"/><circle cx="226" cy="130" r="17" fill="#F2EEE6"/><path d="M226 109C255 110 253 160 270 205C245 185 244 150 232 140Z" fill="#D9A441"/><path d="M214 150Q226 143 238 150L234 182L272 259H180L218 182Z" fill="#F2EEE6"/><path d="M192 165L215 172" stroke="#F2EEE6" stroke-width="7" stroke-linecap="round"/><g fill="#D9A441"><rect x="45" y="70" width="14" height="6" transform="rotate(34 52 73)"/><rect x="120" y="95" width="7" height="12" transform="rotate(-21 123 101)"/><rect x="262" y="88" width="16" height="7" transform="rotate(-48 270 91)"/><rect x="341" y="130" width="8" height="15" transform="rotate(27 345 137)"/><rect x="105" y="195" width="12" height="5" transform="rotate(63 111 197)"/><circle cx="290" cy="195" r="4"/></g><g fill="#F2EEE6"><rect x="92" y="52" width="6" height="11" transform="rotate(52 95 57)"/><rect x="205" y="75" width="12" height="5" transform="rotate(12 211 77)"/><rect x="318" y="66" width="9" height="9" transform="rotate(38 322 70)"/><rect x="62" y="155" width="5" height="14" transform="rotate(-39 64 162)"/><rect x="296" y="230" width="13" height="5" transform="rotate(-15 302 232)"/><circle cx="128" cy="142" r="3"/></g></svg>
-            <figcaption>Illustration : mariés sous un porche, parmi les confettis.</figcaption>
+            <div class="bloc vue-confettis illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : sortie de la mairie, sous les confettis"></div>
+            <figcaption>Sortie de la mairie, sous les confettis.</figcaption>
           </figure>
-          <div>
+          <div class="corps">
             <h2>Mariage</h2>
             <p class="prix">67 €</p>
             <div class="accroche"><p>Vivez votre journée : je la suis sans la diriger, au plus près des rires et des regards.</p></div>
@@ -80,10 +80,10 @@
         </article>
         <article class="formule">
           <figure class="vue">
-            <svg class="illustration" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dessin d'une façade en pierre avec des fenêtres en perspective"><rect width="400" height="300" fill="#161514"/><path d="M60 70L290 40V270L60 250Z" fill="#6B5A39"/><path d="M290 40L355 82V256L290 270Z" fill="#D9A441"/><path d="M60 70L290 40L355 82" fill="none" stroke="#F2EEE6" stroke-width="7"/><path d="M60 126L290 110M60 186L290 190M290 110L355 137M290 190L355 196" stroke="#161514" stroke-width="2"/><g fill="#161514" stroke="#F2EEE6" stroke-width="3"><path d="M80 86L115 82V117L80 119ZM80 141L115 140V174L80 174ZM80 196L115 197V232L80 230Z"/><path d="M145 79L190 74V111L145 114ZM145 138L190 136V174L145 174ZM145 198L190 199V236L145 234Z"/><path d="M220 71L270 65V106L220 109ZM220 135L270 133V174L220 174ZM220 199L270 201V241L220 238Z"/></g><path d="M25 262L290 272L375 256" fill="none" stroke="#F2EEE6" stroke-width="4"/></svg>
-            <figcaption>Illustration : façade en pierre, lumière du soir.</figcaption>
+            <div class="bloc vue-facade illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : façade en pierre, ombres du soir"></div>
+            <figcaption>Façade en pierre, ombres du soir.</figcaption>
           </figure>
-          <div>
+          <div class="corps">
             <h2>Architecture</h2>
             <p class="prix">67 €</p>
             <div class="accroche"><p>Vos lieux se montrent sous leur plus beau jour.</p></div>
