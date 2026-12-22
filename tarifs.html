@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tarifs : portrait, mariage, architecture | Atelier Lumen</title>
-  <meta name="description" content="Portrait, mariage ou architecture en lumière naturelle à l'Atelier Lumen : chaque formule est à 67 €. Choisissez la vôtre et écrivez-moi.">
+  <meta name="description" content="Portrait, mariage ou architecture en lumière naturelle à l'Atelier Lumen : portrait 37 €, mariage 122 €, architecture 92 €. Choisissez votre formule.">
   <link rel="stylesheet" href="style.css">
   <style>
-    .formules { display: grid; gap: 3.5rem; margin-top: 1.5rem; }
+    .formules { display: grid; gap: 3.5rem; max-width: 28rem; margin-top: 2.5rem; }
     .formule { display: flex; flex-direction: column; gap: 1rem; border-top: 2px solid var(--accent); padding-top: 1rem; }
     .formule .vue { margin: 0; }
-    .illustration { display: block; width: 100%; height: auto; }
+    .illustration { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 50%; }
+    .cadrage-haut { object-position: 50% 30%; }
     .corps { display: flex; flex-direction: column; flex: 1; }
     .corps dt { color: var(--accent); font-size: 0.85rem; font-weight: 700; margin-top: 1rem; }
     .corps dd { margin: 0; }
@@ -18,16 +19,12 @@
     .reserver .bouton { display: inline-flex; align-items: center; min-height: 44px; }
     .reserver .bouton:focus-visible { outline: 3px solid #F2EEE6; outline-offset: 3px; }
     .formule figcaption { font-size: 0.95rem; padding-top: 0.5rem; margin-bottom: 0.5rem; }
-    .prix-unique { font-family: Georgia, serif; font-size: clamp(3rem, 8vw, 6rem); line-height: 1.1; margin: 1rem 0 0.5rem; color: #D9A441; background: #161514; }
+    .prix { font-family: Georgia, serif; font-size: 3.5rem; line-height: 1.1; margin: 0 0 1rem; color: #D9A441; background: #161514; }
     @media (min-width: 56rem) {
-      .formules { grid-template-columns: 0.724fr 0.667fr; column-gap: 2rem; row-gap: 0; }
-      .formule:nth-child(3) { grid-column: 1 / -1; margin-top: 3.5rem; }
-      .formule { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
-      .corps { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+      .formules { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; column-gap: 2rem; row-gap: 0; }
+      .formule { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+      .corps { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
       .reserver { align-self: end; }
-      .formule h2 { font-size: 2rem; }
-      .illustration { width: 100%; height: auto; }
-      .formule figcaption { min-height: 3.5em; }
     }
   </style>
 </head>
@@ -47,17 +44,17 @@
   <main>
     <section class="page section">
       <h1>Tarifs</h1>
-      <p class="prix-unique">67 € la formule</p>
-      <p>Images triées et retouchées, sous trois semaines</p>
+      <p>Images triées et retouchées, livrées sous trois semaines.</p>
       <p>Un visage, une fête, une façade : choisissez ce que la lumière va raconter.</p>
       <div class="formules">
         <article class="formule">
           <figure class="vue">
-            <img class="illustration" src="images/portrait.svg" alt="Portrait d'une femme portant un foulard bordeaux et une veste en jean">
-            <figcaption>Foulard bordeaux et veste en jean.</figcaption>
+            <img class="illustration cadrage-haut" width="800" height="1000" src="images/portrait.svg" alt="Portrait d'une femme portant un foulard bordeaux et une veste en jean">
+            <figcaption>Repartez avec un portrait qui vous ressemble vraiment.</figcaption>
           </figure>
           <div class="corps">
             <h2>Portrait</h2>
+            <p class="prix">37 €</p>
             <div class="accroche"><p>Je vous guide pour trouver des poses qui vous ressemblent.</p></div>
             <dl>
               <dt>Moment</dt><dd>Une heure rien que pour vous</dd>
@@ -68,11 +65,12 @@
         </article>
         <article class="formule">
           <figure class="vue">
-            <img class="illustration" loading="lazy" src="images/mariage.svg" alt="Photo de mariage montrant les mariés">
-            <figcaption>Les mariés, le jour de leur union.</figcaption>
+            <img class="illustration cadrage-haut" width="800" height="1000" loading="lazy" src="images/mariage.svg" alt="Photo de mariage montrant les mariés">
+            <figcaption>Retrouvez ce regard, bien après la fête.</figcaption>
           </figure>
           <div class="corps">
             <h2>Mariage</h2>
+            <p class="prix">122 €</p>
             <div class="accroche"><p>Vivez votre journée : je la suis sans la diriger, au plus près des rires et des regards.</p></div>
             <dl>
               <dt>Moment</dt><dd>Des derniers préparatifs à la première danse</dd>
@@ -83,11 +81,12 @@
         </article>
         <article class="formule">
           <figure class="vue">
-            <img class="illustration" loading="lazy" src="images/villa.svg" alt="Villa contemporaine blanc cassé aux fenêtres anthracite, avec piscine, sous un ciel bleu">
-            <figcaption>Villa contemporaine et sa piscine, en plein jour.</figcaption>
+            <img class="illustration" width="800" height="1000" loading="lazy" src="images/villa.svg" alt="Villa contemporaine blanc cassé aux fenêtres anthracite, avec piscine, sous un ciel bleu">
+            <figcaption>Donnez envie d'entrer dès la première image.</figcaption>
           </figure>
           <div class="corps">
             <h2>Architecture</h2>
+            <p class="prix">92 €</p>
             <div class="accroche"><p>Vos lieux se montrent sous leur plus beau jour.</p></div>
             <dl>
               <dt>Moment</dt><dd>À l'heure où la lumière sculpte les volumes et réveille les matières</dd>
