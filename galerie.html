@@ -6,6 +6,16 @@
   <title>Galerie : portrait, mariage, architecture | Atelier Lumen</title>
   <meta name="description" content="Trois séries d'Atelier Lumen : portrait, mariage et architecture.">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .series { display: grid; gap: 3.5rem; margin-top: 2.5rem; }
+    .serie figure { margin: 0 0 1rem; }
+    .serie img { display: block; width: 100%; height: auto; }
+    .serie figcaption { padding-top: 0.5rem; font-size: 0.95rem; }
+    @media (min-width: 56rem) {
+      .series { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+      .serie img { aspect-ratio: 4 / 5; object-fit: contain; }
+    }
+  </style>
 </head>
 <body>
   <header class="page entete">
@@ -23,63 +33,32 @@
   <main>
     <section class="page section">
       <h1>Galerie</h1>
-      <p>Je range mon travail en trois séries. Des blocs de couleur tiennent ici la place des photographies, avec pour chacun la scène et la lumière.</p>
-    </section>
-
-    <section class="page section" aria-labelledby="portrait">
-      <h2 id="portrait">Portrait</h2>
-      <p>Je photographie près d'une fenêtre ou dehors, et je laisse le temps de s'installer.</p>
-      <div class="grille">
-        <figure class="vue">
-          <div class="bloc vue-fenetre" aria-hidden="true"></div>
-          <figcaption>Visage de trois quarts, lumière de fenêtre.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-etabli" aria-hidden="true"></div>
-          <figcaption>Portrait d'une artisane à son établi, en fin de matinée.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-soleil" aria-hidden="true"></div>
-          <figcaption>Portrait en extérieur, soleil bas.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="page section" aria-labelledby="mariage">
-      <h2 id="mariage">Mariage</h2>
-      <p>Je suis la journée sans la diriger : les préparatifs, la cérémonie, la table.</p>
-      <div class="grille">
-        <figure class="vue">
-          <div class="bloc vue-boutons" aria-hidden="true"></div>
-          <figcaption>Les derniers boutons, avant de partir.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-confettis" aria-hidden="true"></div>
-          <figcaption>Sortie de la mairie, sous les confettis.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-guirlandes" aria-hidden="true"></div>
-          <figcaption>Première danse, lumière des guirlandes.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="page section" aria-labelledby="architecture">
-      <h2 id="architecture">Architecture</h2>
-      <p>J'attends l'heure où la lumière dessine les volumes et les matières.</p>
-      <div class="grille">
-        <figure class="vue">
-          <div class="bloc vue-facade" aria-hidden="true"></div>
-          <figcaption>Façade en pierre, ombres du soir.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-escalier" aria-hidden="true"></div>
-          <figcaption>Escalier en béton, lumière venue du toit.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-verriere" aria-hidden="true"></div>
-          <figcaption>Atelier sous verrière, par temps couvert.</figcaption>
-        </figure>
+      <p>Je range mon travail en trois séries : un visage, une fête, une maison.</p>
+      <div class="series">
+        <section class="serie" aria-labelledby="portrait">
+          <h2 id="portrait">Portrait</h2>
+          <figure>
+            <img src="images/portrait.svg" alt="Portrait d'une femme portant un foulard bordeaux et une veste en jean">
+            <figcaption>Foulard bordeaux et veste en jean.</figcaption>
+          </figure>
+          <p>Je photographie près d'une fenêtre ou dehors, et je laisse le temps de s'installer.</p>
+        </section>
+        <section class="serie" aria-labelledby="mariage">
+          <h2 id="mariage">Mariage</h2>
+          <figure>
+            <img src="images/mariage.svg" alt="Photo de mariage montrant les mariés">
+            <figcaption>Les mariés, le jour de leur union.</figcaption>
+          </figure>
+          <p>Je suis la journée sans la diriger : les préparatifs, la cérémonie, la table.</p>
+        </section>
+        <section class="serie" aria-labelledby="architecture">
+          <h2 id="architecture">Architecture</h2>
+          <figure>
+            <img src="images/villa.svg" alt="Villa contemporaine blanc cassé aux fenêtres anthracite, avec piscine, sous un ciel bleu">
+            <figcaption>Villa contemporaine et sa piscine, en plein jour.</figcaption>
+          </figure>
+          <p>J'attends l'heure où la lumière dessine les volumes et les matières.</p>
+        </section>
       </div>
       <div class="actions">
         <a class="bouton" href="contact.html">Me parler de votre projet</a>
