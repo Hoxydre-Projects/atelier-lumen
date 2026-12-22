@@ -12,8 +12,9 @@
     .serie img { display: block; width: 100%; height: auto; }
     .serie figcaption { padding-top: 0.5rem; font-size: 0.95rem; }
     @media (min-width: 56rem) {
-      .series { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-      .serie img { aspect-ratio: 4 / 5; object-fit: contain; }
+      .series { grid-template-columns: 0.724fr 0.667fr; gap: 3.5rem 2rem; }
+      .series .serie:nth-child(3) { grid-column: 1 / -1; }
+      .serie img { aspect-ratio: auto; width: 100%; height: auto; }
     }
   </style>
 </head>
