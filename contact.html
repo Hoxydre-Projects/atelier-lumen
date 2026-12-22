@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Atelier Lumen</title>
+  <meta name="description" content="Écrivez à Atelier Lumen pour une séance de portrait, un mariage ou une photographie d'architecture.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="entete">
+      <a class="marque" href="index.html">Atelier Lumen</a>
+      <nav aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <main class="page">
+    <section class="section">
+      <h1>Parlez-moi de votre séance</h1>
+      <p>Portrait, mariage ou architecture : indiquez-moi la date envisagée, le lieu et ce que vous voulez garder en image.</p>
+      <p>Votre nom, votre adresse e-mail et votre message sont enregistrés pour que je puisse vous répondre.</p>
+
+      <noscript><p>Ce formulaire a besoin de JavaScript pour envoyer votre message.</p></noscript>
+
+      <form class="formulaire" id="formulaire-contact" method="post">
+        <div class="champ">
+          <label for="name">Nom</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+        </div>
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" maxlength="3000" required></textarea>
+        </div>
+        <div class="piege" aria-hidden="true">
+          <label for="website">Laissez ce champ vide</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="bouton" type="submit">Envoyer le message</button>
+        <p class="etat" id="etat" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <div class="page">
+    <footer class="pied">
+      <p>Atelier Lumen, photographe fictif. Site de démonstration.</p>
+    </footer>
+  </div>
+
+  <script>
+    const formulaire = document.getElementById("formulaire-contact");
+    const etat = document.getElementById("etat");
+    const bouton = formulaire.querySelector("button");
+
+    formulaire.addEventListener("submit", async (evenement) => {
+      evenement.preventDefault();
+      const donnees = Object.fromEntries(new FormData(formulaire));
+      bouton.disabled = true;
+      etat.classList.remove("erreur");
+      etat.textContent = "Envoi en cours…";
+      try {
+        const reponse = await fetch("__API_URL__/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(donnees)
+        });
+        if (!reponse.ok) throw new Error("envoi refusé");
+        formulaire.reset();
+        etat.textContent = "Merci, votre message est bien enregistré.";
+      } catch (erreur) {
+        etat.classList.add("erreur");
+        etat.textContent = "Le message n'est pas parti. Vérifiez les champs et votre connexion, puis réessayez.";
+      } finally {
+        bouton.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
