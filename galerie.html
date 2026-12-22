@@ -8,6 +8,13 @@
   <link rel="stylesheet" href="style.css">
   <style>
     .photo { display: block; width: 100%; max-width: 32rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; }
+    section[aria-labelledby] .grille { grid-template-columns: 1fr; }
+    section[aria-labelledby] .vue { margin: 0; }
+    @media (min-width: 56rem) {
+      section[aria-labelledby] { display: grid; grid-template-columns: 1fr 32rem; grid-template-rows: auto auto 1fr; column-gap: 3rem; align-items: start; }
+      section[aria-labelledby] > h2, section[aria-labelledby] > p, section[aria-labelledby] > .actions { grid-column: 1; }
+      section[aria-labelledby] > .grille { grid-column: 2; grid-row: 1 / span 3; margin: 0; }
+    }
   </style>
 </head>
 <body>
@@ -26,7 +33,7 @@
   <main>
     <section class="page section">
       <h1>Galerie</h1>
-      <p>Je range mon travail en trois séries. Chaque série s'ouvre sur une photographie. Les blocs de couleur qui suivent décrivent d'autres scènes.</p>
+      <p>Trois séries : portrait, mariage, architecture.</p>
     </section>
 
     <section class="page section" aria-labelledby="portrait">
@@ -36,14 +43,6 @@
         <figure class="vue">
           <img class="photo" src="images/portrait.svg" alt="Photographie de portrait" width="800" height="1000" loading="lazy">
           <figcaption>Séance portrait.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-etabli" aria-hidden="true"></div>
-          <figcaption>Portrait d'une artisane à son établi, en fin de matinée.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-soleil" aria-hidden="true"></div>
-          <figcaption>Portrait en extérieur, soleil bas.</figcaption>
         </figure>
       </div>
     </section>
@@ -56,14 +55,6 @@
           <img class="photo" src="images/mariage.svg" alt="Mariés enlacés devant un mur en pierre claire" width="800" height="1000" loading="lazy">
           <figcaption>Mariés devant un mur en pierre claire.</figcaption>
         </figure>
-        <figure class="vue">
-          <div class="bloc vue-confettis" aria-hidden="true"></div>
-          <figcaption>Sortie de la mairie, sous les confettis.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-guirlandes" aria-hidden="true"></div>
-          <figcaption>Première danse, lumière des guirlandes.</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -74,14 +65,6 @@
         <figure class="vue">
           <img class="photo" src="images/villa.svg" alt="Photographie d'une villa" width="800" height="1000" loading="lazy">
           <figcaption>Architecture : une villa.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-escalier" aria-hidden="true"></div>
-          <figcaption>Escalier en béton, lumière venue du toit.</figcaption>
-        </figure>
-        <figure class="vue">
-          <div class="bloc vue-verriere" aria-hidden="true"></div>
-          <figcaption>Atelier sous verrière, par temps couvert.</figcaption>
         </figure>
       </div>
       <div class="actions">
