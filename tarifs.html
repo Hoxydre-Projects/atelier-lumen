@@ -6,6 +6,19 @@
   <title>Tarifs : portrait, mariage, architecture | Atelier Lumen</title>
   <meta name="description" content="Portrait, mariage ou architecture en lumière naturelle à l'Atelier Lumen : chaque formule est à 67 €. Choisissez la vôtre et écrivez-moi.">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .formules { display: grid; gap: 3.5rem; margin-top: 2.5rem; }
+    .formule { display: grid; gap: 1.5rem; border-top: 2px solid var(--accent); padding-top: 1.5rem; }
+    .formule .bloc { aspect-ratio: 4 / 3; }
+    .formule figcaption { font-size: 0.95rem; }
+    .prix { font-family: var(--titre); font-size: 3.5rem; line-height: 1.1; color: #D9A441; background: #161514; }
+    @media (min-width: 56rem) {
+      .formule { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+      .formule:nth-child(even) .vue { order: 2; }
+      .formule h2 { font-size: 2.25rem; }
+      .prix { font-size: 4.5rem; }
+    }
+  </style>
 </head>
 <body>
   <header class="page entete">
@@ -24,27 +37,45 @@
     <section class="page section">
       <h1>Tarifs</h1>
       <p>Un visage, une fête, une façade : choisissez ce que la lumière va raconter. Chaque formule est à 67 €.</p>
-      <div class="seances">
-        <article class="seance">
-          <h2>Portrait</h2>
-          <p style="font-family: var(--titre); font-size: 2.5rem; color: #D9A441; background: #161514;">67 €</p>
-          <p>Une heure rien que pour vous, et je vous guide pour trouver des poses qui vous ressemblent.</p>
-          <p>Chez vous, dans votre atelier ou au grand air : on s'installe là où vous êtes bien.</p>
-          <p>Vos images, triées et retouchées, arrivent sous trois semaines.</p>
+      <div class="formules">
+        <article class="formule">
+          <figure class="vue">
+            <div class="bloc vue-fenetre" aria-hidden="true"></div>
+            <figcaption>Visage de trois quarts, lumière de fenêtre.</figcaption>
+          </figure>
+          <div>
+            <h2>Portrait</h2>
+            <p class="prix">67 €</p>
+            <p>Une heure rien que pour vous, et je vous guide pour trouver des poses qui vous ressemblent.</p>
+            <p>Chez vous, dans votre atelier ou au grand air : on s'installe là où vous êtes bien.</p>
+            <p>Vos images, triées et retouchées, arrivent sous trois semaines.</p>
+          </div>
         </article>
-        <article class="seance">
-          <h2>Mariage</h2>
-          <p style="font-family: var(--titre); font-size: 2.5rem; color: #D9A441; background: #161514;">67 €</p>
-          <p>Des derniers préparatifs à la première danse, vivez votre journée : je la suis sans la diriger.</p>
-          <p>À Nantes et aux alentours, au plus près des rires et des regards.</p>
-          <p>Revivez le tout avec vos images triées et retouchées, sous trois semaines.</p>
+        <article class="formule">
+          <figure class="vue">
+            <div class="bloc vue-confettis" aria-hidden="true"></div>
+            <figcaption>Sortie de la mairie, sous les confettis.</figcaption>
+          </figure>
+          <div>
+            <h2>Mariage</h2>
+            <p class="prix">67 €</p>
+            <p>Des derniers préparatifs à la première danse, vivez votre journée : je la suis sans la diriger.</p>
+            <p>À Nantes et aux alentours, au plus près des rires et des regards.</p>
+            <p>Revivez le tout avec vos images triées et retouchées, sous trois semaines.</p>
+          </div>
         </article>
-        <article class="seance">
-          <h2>Architecture</h2>
-          <p style="font-family: var(--titre); font-size: 2.5rem; color: #D9A441; background: #161514;">67 €</p>
-          <p>Je viens à l'heure où la lumière sculpte les volumes et réveille les matières.</p>
-          <p>Façades, escaliers, ateliers : vos lieux se montrent sous leur plus beau jour.</p>
-          <p>Vos images, triées et retouchées, arrivent sous trois semaines.</p>
+        <article class="formule">
+          <figure class="vue">
+            <div class="bloc vue-facade" aria-hidden="true"></div>
+            <figcaption>Façade en pierre, ombres du soir.</figcaption>
+          </figure>
+          <div>
+            <h2>Architecture</h2>
+            <p class="prix">67 €</p>
+            <p>Je viens à l'heure où la lumière sculpte les volumes et réveille les matières.</p>
+            <p>Façades, escaliers, ateliers : vos lieux se montrent sous leur plus beau jour.</p>
+            <p>Vos images, triées et retouchées, arrivent sous trois semaines.</p>
+          </div>
         </article>
       </div>
       <div class="actions">
