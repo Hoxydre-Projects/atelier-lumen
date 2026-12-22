@@ -93,6 +93,10 @@ a:hover { text-decoration-thickness: 2px; }
 .vue-facade { background: linear-gradient(160deg, #D9A441 0 22%, #201E1C 22% 34%, #6B5A3A 34% 58%, #201E1C 58%); }
 .vue-escalier { background: repeating-linear-gradient(155deg, #6B5A3A 0 1.5rem, #2A2724 1.5rem 3rem); }
 .vue-verriere { background: repeating-linear-gradient(90deg, #201E1C 0 0.4rem, #8A847A 0.4rem 4rem); }
+.vue-etabli { background: linear-gradient(180deg, #201E1C 0 38%, #D9A441 38% 40%, #6B5A3A 40% 70%, #2A2724 70%); }
+.vue-boutons { background: radial-gradient(circle, #F2EEE6 0 0.35rem, transparent 0.4rem) center top / 100% 3.5rem repeat-y, linear-gradient(90deg, #2A2724, #6B5A3A 50%, #2A2724); }
+.vue-confettis { background: radial-gradient(circle, #F2EEE6 0 4px, transparent 5px) 0 0 / 3.5rem 4.5rem, radial-gradient(circle, #D9A441 0 5px, transparent 6px) 1.5rem 2rem / 4.5rem 3.5rem, #2A2724; }
+.vue-guirlandes { background: radial-gradient(circle, #F2EEE6 0 3px, #D9A441 4px 7px, transparent 14px) 0 18% / 3rem 2rem repeat-x, radial-gradient(circle, #F2EEE6 0 3px, #D9A441 4px 7px, transparent 14px) 1.5rem 36% / 3rem 2rem repeat-x, linear-gradient(180deg, #201E1C 0 55%, #4A4339); }
 .vue figcaption { padding-top: 0.5rem; }
 
 .ouverture { margin: 2.5rem 0 0; }
