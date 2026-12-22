@@ -1,2 +1,2 @@
-# atelier-lumen
-Site vitrine d'Atelier Lumen, photographe fictif
+# Atelier Lumen
+Site vitrine d'un photographe fictif : accueil, galerie et contact.
