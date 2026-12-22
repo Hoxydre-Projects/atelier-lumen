@@ -8,21 +8,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page">
-    <header class="entete">
-      <a class="marque" href="index.html">Atelier Lumen</a>
-      <nav aria-label="Navigation principale">
-        <ul class="menu">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="galerie.html">Galerie</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-  </div>
+  <header class="page entete">
+    <a class="marque" href="index.html">Atelier Lumen</a>
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <main class="page">
-    <section class="section">
+  <main>
+    <section class="page section">
       <h1>Parlez-moi de votre séance</h1>
       <p>Portrait, mariage ou architecture : indiquez-moi la date envisagée, le lieu et ce que vous voulez garder en image.</p>
       <p>Votre nom, votre adresse e-mail et votre message sont enregistrés pour que je puisse vous répondre.</p>
@@ -52,11 +50,9 @@
     </section>
   </main>
 
-  <div class="page">
-    <footer class="pied">
-      <p>Atelier Lumen, photographe fictif. Site de démonstration.</p>
-    </footer>
-  </div>
+  <footer class="page pied">
+    <p>Atelier Lumen, photographe fictif. Site de démonstration.</p>
+  </footer>
 
   <script>
     const formulaire = document.getElementById("formulaire-contact");

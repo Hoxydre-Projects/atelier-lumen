@@ -38,6 +38,7 @@ h3 { font-size: 1.25rem; }
 p { margin: 0 0 1rem; max-width: 38rem; }
 
 a { background: transparent; color: #D9A441; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
 
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
@@ -53,10 +54,12 @@ a { background: transparent; color: #D9A441; text-underline-offset: 0.2em; }
 }
 
 .marque { font-family: var(--titre); font-size: 1.35rem; text-decoration: none; background: #161514; color: #F2EEE6; }
+.marque, .actions a:not(.bouton) { display: inline-block; padding: 0.6rem 0; }
 
 .menu { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
-.menu a { display: inline-block; padding: 0.4rem 0; text-decoration: none; background: #161514; color: #F2EEE6; }
+.menu a { display: inline-block; padding: 0.6rem 0; min-width: 44px; text-decoration: none; background: #161514; color: #F2EEE6; }
 .menu a[aria-current="page"] { border-bottom: 2px solid var(--accent); background: #161514; color: #D9A441; }
+.menu a:hover, .marque:hover { background: #161514; color: #D9A441; }
 
 .section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
 .section + .section { border-top: 1px solid var(--ligne); }
@@ -75,6 +78,8 @@ a { background: transparent; color: #D9A441; text-underline-offset: 0.2em; }
   text-decoration: none;
   cursor: pointer;
 }
+.bouton:hover:not(:disabled) { background: #F2EEE6; color: #161514; border-color: #F2EEE6; }
+.bouton:active:not(:disabled) { transform: translateY(1px); }
 .bouton:disabled { cursor: wait; border-style: dashed; }
 
 .seances { display: grid; gap: 2.5rem; margin: 2rem 0 0; }
@@ -83,9 +88,16 @@ a { background: transparent; color: #D9A441; text-underline-offset: 0.2em; }
 .grille { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 2rem 0 0; }
 .vue { margin: 0; }
 .bloc { aspect-ratio: 4 / 5; border: 1px solid var(--ligne); background: #2A2724; color: #F2EEE6; }
-.bloc-clair { background: #4A4339; color: #F2EEE6; }
-.bloc-ambre { background: #D9A441; color: #161514; }
+.vue-fenetre { background: linear-gradient(105deg, #D9A441 0 8%, #6B5A3A 30%, #201E1C 72%); }
+.vue-soleil { background: radial-gradient(circle at 72% 30%, #F2EEE6 0, #D9A441 14%, #4A4339 38%, #201E1C 75%); }
+.vue-facade { background: linear-gradient(160deg, #D9A441 0 22%, #201E1C 22% 34%, #6B5A3A 34% 58%, #201E1C 58%); }
+.vue-escalier { background: repeating-linear-gradient(155deg, #6B5A3A 0 1.5rem, #2A2724 1.5rem 3rem); }
+.vue-verriere { background: repeating-linear-gradient(90deg, #201E1C 0 0.4rem, #8A847A 0.4rem 4rem); }
 .vue figcaption { padding-top: 0.5rem; }
+
+.ouverture { margin: 2.5rem 0 0; }
+.ouverture .bloc { aspect-ratio: 4 / 5; }
+.ouverture figcaption { padding-top: 0.5rem; }
 
 .formulaire { display: grid; gap: 1.25rem; max-width: 34rem; margin-top: 2rem; }
 .champ { display: grid; gap: 0.35rem; }
@@ -98,6 +110,7 @@ a { background: transparent; color: #D9A441; text-underline-offset: 0.2em; }
   color: #F2EEE6;
   font: inherit;
 }
+.champ input:hover, .champ textarea:hover { border-color: #D9A441; }
 .champ textarea { min-height: 10rem; resize: vertical; }
 .formulaire .bouton { justify-self: start; }
 .piege { position: absolute; left: -9999px; }
@@ -108,12 +121,14 @@ a { background: transparent; color: #D9A441; text-underline-offset: 0.2em; }
 
 @media (min-width: 40rem) {
   .grille { grid-template-columns: repeat(2, 1fr); }
+  .grille .vue:first-child { grid-column: 1 / -1; }
+  .grille .vue:first-child .bloc { aspect-ratio: 16 / 9; }
 }
 
 @media (min-width: 56rem) {
   h1 { font-size: 3.25rem; }
-  .page { padding: 0 3rem; }
+  .page { padding-left: 3rem; padding-right: 3rem; }
   .section { padding-top: 5rem; padding-bottom: 5rem; }
   .seances { grid-template-columns: repeat(3, 1fr); }
-  .grille { grid-template-columns: repeat(3, 1fr); }
+  .ouverture .bloc { aspect-ratio: 16 / 9; }
 }
