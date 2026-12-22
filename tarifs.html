@@ -10,7 +10,7 @@
     .formules { display: grid; gap: 3.5rem; margin-top: 1.5rem; }
     .formule { display: flex; flex-direction: column; gap: 1rem; border-top: 2px solid var(--accent); padding-top: 1rem; }
     .formule .vue { margin: 0; }
-    .illustration { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+    .illustration { display: block; width: 100%; height: auto; }
     .corps { display: flex; flex-direction: column; flex: 1; }
     .corps dt { font-weight: 700; margin-top: 0.75rem; }
     .corps dd { margin: 0; }
@@ -22,6 +22,7 @@
     @media (min-width: 56rem) {
       .formules { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
       .formule h2 { font-size: 2rem; }
+      .illustration { aspect-ratio: 4 / 5; object-fit: contain; }
       .formule figcaption { min-height: 3.5em; }
     }
   </style>
@@ -46,8 +47,8 @@
       <div class="formules">
         <article class="formule">
           <figure class="vue">
-            <div class="bloc vue-fenetre illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : visage de trois quarts, lumière de fenêtre"></div>
-            <figcaption>Visage de trois quarts, lumière de fenêtre.</figcaption>
+            <img class="illustration" src="images/portrait.svg" alt="Portrait d'une femme portant un foulard bordeaux et une veste en jean">
+            <figcaption>Foulard bordeaux et veste en jean.</figcaption>
           </figure>
           <div class="corps">
             <h2>Portrait</h2>
@@ -63,8 +64,8 @@
         </article>
         <article class="formule">
           <figure class="vue">
-            <div class="bloc vue-confettis illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : sortie de la mairie, sous les confettis"></div>
-            <figcaption>Sortie de la mairie, sous les confettis.</figcaption>
+            <img class="illustration" src="images/mariage.svg" alt="Photo de mariage montrant les mariés">
+            <figcaption>Les mariés, le jour de leur union.</figcaption>
           </figure>
           <div class="corps">
             <h2>Mariage</h2>
@@ -80,8 +81,8 @@
         </article>
         <article class="formule">
           <figure class="vue">
-            <div class="bloc vue-facade illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : façade en pierre, ombres du soir"></div>
-            <figcaption>Façade en pierre, ombres du soir.</figcaption>
+            <img class="illustration" src="images/villa.svg" alt="Villa contemporaine blanc cassé aux fenêtres anthracite, avec piscine, sous un ciel bleu">
+            <figcaption>Villa contemporaine et sa piscine, en plein jour.</figcaption>
           </figure>
           <div class="corps">
             <h2>Architecture</h2>
