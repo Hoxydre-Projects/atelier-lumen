@@ -6,6 +6,25 @@
   <title>Tarifs : portrait, mariage, architecture | Atelier Lumen</title>
   <meta name="description" content="Portrait, mariage ou architecture en lumière naturelle à l'Atelier Lumen : chaque formule est à 67 €. Choisissez la vôtre et écrivez-moi.">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .formules { display: grid; gap: 3.5rem; margin-top: 1.5rem; }
+    .formule { display: flex; flex-direction: column; gap: 1rem; border-top: 2px solid var(--accent); padding-top: 1rem; }
+    .formule .vue { margin: 0; }
+    .illustration { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+    .corps { display: flex; flex-direction: column; flex: 1; }
+    .corps dt { font-weight: 700; margin-top: 0.75rem; }
+    .corps dd { margin: 0; }
+    .reserver { margin-top: auto; padding-top: 1.5rem; }
+    .reserver .bouton { display: inline-flex; align-items: center; min-height: 44px; }
+    .reserver .bouton:focus-visible { outline: 3px solid #F2EEE6; outline-offset: 3px; }
+    .formule figcaption { font-size: 0.95rem; }
+    .prix { font-family: var(--titre); font-size: 3.5rem; line-height: 1.1; color: #D9A441; background: #161514; }
+    @media (min-width: 56rem) {
+      .formules { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+      .formule h2 { font-size: 2rem; }
+      .formule figcaption { min-height: 3.5em; }
+    }
+  </style>
 </head>
 <body>
   <header class="page entete">
@@ -24,32 +43,60 @@
     <section class="page section">
       <h1>Tarifs</h1>
       <p>Un visage, une fête, une façade : choisissez ce que la lumière va raconter. Chaque formule est à 67 €.</p>
-      <div class="seances">
-        <article class="seance">
-          <h2>Portrait</h2>
-          <p style="font-family: var(--titre); font-size: 2.5rem; color: #D9A441; background: #161514;">67 €</p>
-          <p>Une heure rien que pour vous, et je vous guide pour trouver des poses qui vous ressemblent.</p>
-          <p>Chez vous, dans votre atelier ou au grand air : on s'installe là où vous êtes bien.</p>
-          <p>Vos images, triées et retouchées, arrivent sous trois semaines.</p>
+      <div class="formules">
+        <article class="formule">
+          <figure class="vue">
+            <div class="bloc vue-fenetre illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : visage de trois quarts, lumière de fenêtre"></div>
+            <figcaption>Visage de trois quarts, lumière de fenêtre.</figcaption>
+          </figure>
+          <div class="corps">
+            <h2>Portrait</h2>
+            <p class="prix">67 €</p>
+            <div class="accroche"><p>Je vous guide pour trouver des poses qui vous ressemblent.</p></div>
+            <dl>
+              <dt>Moment</dt><dd>Une heure rien que pour vous</dd>
+              <dt>Lieu</dt><dd>Chez vous, dans votre atelier ou au grand air</dd>
+              <dt>Livraison</dt><dd>Images triées et retouchées, sous trois semaines</dd>
+            </dl>
+            <div class="reserver"><a class="bouton" href="contact.html">Réserver un portrait</a></div>
+          </div>
         </article>
-        <article class="seance">
-          <h2>Mariage</h2>
-          <p style="font-family: var(--titre); font-size: 2.5rem; color: #D9A441; background: #161514;">67 €</p>
-          <p>Des derniers préparatifs à la première danse, vivez votre journée : je la suis sans la diriger.</p>
-          <p>À Nantes et aux alentours, au plus près des rires et des regards.</p>
-          <p>Revivez le tout avec vos images triées et retouchées, sous trois semaines.</p>
+        <article class="formule">
+          <figure class="vue">
+            <div class="bloc vue-confettis illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : sortie de la mairie, sous les confettis"></div>
+            <figcaption>Sortie de la mairie, sous les confettis.</figcaption>
+          </figure>
+          <div class="corps">
+            <h2>Mariage</h2>
+            <p class="prix">67 €</p>
+            <div class="accroche"><p>Vivez votre journée : je la suis sans la diriger, au plus près des rires et des regards.</p></div>
+            <dl>
+              <dt>Moment</dt><dd>Des derniers préparatifs à la première danse</dd>
+              <dt>Lieu</dt><dd>À Nantes et aux alentours</dd>
+              <dt>Livraison</dt><dd>Images triées et retouchées, sous trois semaines</dd>
+            </dl>
+            <div class="reserver"><a class="bouton" href="contact.html">Réserver un mariage</a></div>
+          </div>
         </article>
-        <article class="seance">
-          <h2>Architecture</h2>
-          <p style="font-family: var(--titre); font-size: 2.5rem; color: #D9A441; background: #161514;">67 €</p>
-          <p>Je viens à l'heure où la lumière sculpte les volumes et réveille les matières.</p>
-          <p>Façades, escaliers, ateliers : vos lieux se montrent sous leur plus beau jour.</p>
-          <p>Vos images, triées et retouchées, arrivent sous trois semaines.</p>
+        <article class="formule">
+          <figure class="vue">
+            <div class="bloc vue-facade illustration" role="img" aria-label="Bloc de couleur à la place d'une photo : façade en pierre, ombres du soir"></div>
+            <figcaption>Façade en pierre, ombres du soir.</figcaption>
+          </figure>
+          <div class="corps">
+            <h2>Architecture</h2>
+            <p class="prix">67 €</p>
+            <div class="accroche"><p>Vos lieux se montrent sous leur plus beau jour.</p></div>
+            <dl>
+              <dt>Moment</dt><dd>À l'heure où la lumière sculpte les volumes et réveille les matières</dd>
+              <dt>Lieu</dt><dd>Vos façades, escaliers et ateliers</dd>
+              <dt>Livraison</dt><dd>Images triées et retouchées, sous trois semaines</dd>
+            </dl>
+            <div class="reserver"><a class="bouton" href="contact.html">Réserver une séance architecture</a></div>
+          </div>
         </article>
       </div>
-      <div class="actions">
-        <a class="bouton" href="contact.html">Réserver ma séance</a>
-      </div>
+      
     </section>
   </main>
 
